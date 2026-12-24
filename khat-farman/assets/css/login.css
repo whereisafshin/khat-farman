@@ -1,0 +1,19 @@
+@font-face {
+	font-family: Vazirmatn;
+	src: url("../fonts/Vazirmatn-Regular.woff2") format("woff2");
+	font-display: swap;
+}
+
+body.login { background: #f8fafc; font-family: Vazirmatn, sans-serif; }
+.login h1 a {
+	background: none;
+	color: #172338;
+	font: bold 1.75rem/1.5 Vazirmatn, sans-serif;
+	height: auto;
+	text-indent: 0;
+	width: auto;
+}
+.login form { border-radius: .75rem; }
+.login .button { min-height: 44px; }
+.login a:focus-visible, .login button:focus-visible { outline: 2px solid #4338ca; outline-offset: 3px; }
+

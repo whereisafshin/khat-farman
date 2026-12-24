@@ -1,0 +1,18 @@
+.kf-palette-cards { margin: 0; padding: 0; border: 0; }
+.kf-palette-card {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px;
+	margin-block: 8px;
+	border: 1px solid #757575;
+	border-radius: 6px;
+	background: #fff;
+	color: #1d2327;
+	cursor: pointer;
+}
+.kf-palette-card:focus-within { outline: 2px solid #2271b1; outline-offset: 2px; }
+.kf-palette-card:has(input:checked) { border-color: #2271b1; box-shadow: inset 0 0 0 1px #2271b1; }
+.kf-palette-card__content { flex: 1; min-width: 0; font-weight: 600; }
+.kf-palette-card__swatches { display: flex; margin-block-start: 6px; border: 1px solid #757575; }
+.kf-palette-card__swatches > span { flex: 1; height: 16px; }

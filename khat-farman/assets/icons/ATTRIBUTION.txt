@@ -1,0 +1,5 @@
+Solar icons by 480 Design, CC BY 4.0.
+Source: https://github.com/480-Design/Solar-Icon-Set
+License: https://creativecommons.org/licenses/by/4.0/
+SVG bodies: @iconify-json/solar 1.2.18. Added wrapper sizing, accessibility attributes and CSS classes.
+arrow-up-linear: Solar by 480 Design, CC BY 4.0. SVG body verified at https://101icons.com/icon/solar/arrow-up-linear; wrapper sizing, accessibility attributes and CSS classes added.

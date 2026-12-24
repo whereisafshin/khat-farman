@@ -1,0 +1,17 @@
+/*
+Theme Name: خط فرمان
+Author: خط فرمان
+Description: قالب وبلاگ تخصصی لینوکس، شبکه و خط فرمان. طراحی راست‌به‌چپ، واکنش‌گرا، پشتیبانی از حالت تیره، جستجوی زنده، خبرنامه و مجموعه مقالات. الهام‌گرفته از Linuxize.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: khat-farman
+Tags: blog, rtl-language-support, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, wide-blocks, block-styles
+*/
+
+/*
+استایل‌های اصلی قالب در فایل assets/css/theme.css قرار دارد و از طریق functions.php بارگذاری می‌شود.
+*/

@@ -1,0 +1,2 @@
+Brand glyphs from Bootstrap Icons 1.13.1 (MIT).https://icons.getbootstrap.com/
+Used to identify the corresponding share destination. Brand marks remain the property of their respective owners.
